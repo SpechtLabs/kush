@@ -3,7 +3,7 @@ module github.com/spechtlabs/kush
 go 1.27.0
 
 require (
-	github.com/charmbracelet/huh v1.0.0
+	github.com/charmbracelet/huh v1.0.1
 	github.com/sierrasoftworks/humane-errors-go v0.0.0-20260820132314-9a466da5e0f0
 	github.com/spf13/cobra v1.10.2
 	github.com/spf13/viper v1.21.0
