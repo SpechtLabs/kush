@@ -1,5 +1,15 @@
 # Changelog
 
+## [1.2.3](https://github.com/SpechtLabs/kush/compare/v1.2.2...v1.2.3) (2026-12-04)
+
+
+### Bug Fixes
+
+* **deps:** update module github.com/charmbracelet/huh to v1.0.1 ([#326](https://github.com/SpechtLabs/kush/issues/326)) ([60f4708](https://github.com/SpechtLabs/kush/commit/60f4708d1130ab860412df8df7d80bf6e460dada))
+* **deps:** update module k8s.io/client-go to v0.37.2 ([#241](https://github.com/SpechtLabs/kush/issues/241)) ([89e99ed](https://github.com/SpechtLabs/kush/commit/89e99edecf607802c2bf61c6a1dcd9cd7f14d36b))
+* **deps:** update module k8s.io/client-go to v0.37.3 ([#317](https://github.com/SpechtLabs/kush/issues/317)) ([7c9dd9b](https://github.com/SpechtLabs/kush/commit/7c9dd9b8e573a0a2a021f3bb3309f7c824c3395f))
+* **nix:** update vendorHash for go.sum change in [#188](https://github.com/SpechtLabs/kush/issues/188) ([#207](https://github.com/SpechtLabs/kush/issues/207)) ([227cb54](https://github.com/SpechtLabs/kush/commit/227cb5459734fa76ca1e6e0abb0d1716350de97b))
+
 ## [1.2.2](https://github.com/SpechtLabs/kush/compare/v1.2.1...v1.2.2) (2026-10-05)
 
 
