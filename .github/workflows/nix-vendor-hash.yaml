@@ -47,14 +47,14 @@ jobs:
       # mise has no Nix backend, so Nix comes from the same pinned installer as
       # the Nix job in go.yaml.
       - name: Install Nix
-        uses: cachix/install-nix-action@382a9ed9481c7c1f94f68b72ef105b3417c73877 # v32.1.0
+        uses: cachix/install-nix-action@f0447bf06aa65bf41cbcb8dc59be1676534b620c # v32.1.1
         with:
           nix_path: nixpkgs=channel:nixos-unstable
 
       # Only the task runner: nix:update-hash needs nothing but nix, grep and
       # sed.
       - name: Set up mise
-        uses: jdx/mise-action@138657d3802327733c2c415677eb495ff96a46ca # v5.6.0
+        uses: jdx/mise-action@ea69a564b0fc6275e517b0f8e00bb1c5cb3cbedd # v5.6.1
         with:
           version: ${{ env.MISE_VERSION }}
           install: false
