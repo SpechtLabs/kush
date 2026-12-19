@@ -14,7 +14,7 @@ idiomatic_version_file_enable_tools = []
 # this is the toolchain everything runs on.
 go = "1.27.5"
 "go:golang.org/x/tools/gopls" = "0.25.0"
-"go:github.com/go-delve/delve/cmd/dlv" = "1.27.2"
+"go:github.com/go-delve/delve/cmd/dlv" = "1.28.0"
 
 # Pre-commit for Git hooks
 pre-commit = "4.7.0"
