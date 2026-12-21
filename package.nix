@@ -14,7 +14,7 @@ buildGoModule {
   # Stale after a go.sum change, which fails the Nix CI job. On a pull request
   # the nix-vendor-hash workflow commits the new one; locally, run
   # `mise run nix:update-hash`.
-  vendorHash = "sha256-le1nklFYyGAZbQ4yLXmBeF1a3xZ/Nke7t8JDtgWbYnE=";
+  vendorHash = "sha256-j9+qF06mc+DJANi+ZAms142ederqTejNO/k2fPC98vY=";
 
   subPackages = [ "cmd/kush" ];
 
