@@ -4,32 +4,32 @@ kind: Plugin
 metadata:
   name: kush
 spec:
-  version: v1.2.2
+  version: v1.2.3
   platforms:
     - bin: kush
-      uri: https://github.com/spechtlabs/kush/releases/download/v1.2.2/kush_1.2.2_linux_arm64.tar.gz
-      sha256: 4a9488b41a757fce35dfc7cc49cb2bf0eac98bd6032262030b4054d8492d35cc
+      uri: https://github.com/spechtlabs/kush/releases/download/v1.2.3/kush_1.2.3_linux_arm64.tar.gz
+      sha256: 998dccfd9e145e08c39a7851a854b5d98f0efcb43c09526016ed6e57cda4c16e
       selector:
         matchLabels:
           os: linux
           arch: arm64
     - bin: kush
-      uri: https://github.com/spechtlabs/kush/releases/download/v1.2.2/kush_1.2.2_linux_amd64.tar.gz
-      sha256: 42c268e639e407909278180277ecce5f10bf40702bab17cb00a2b2175174c4da
+      uri: https://github.com/spechtlabs/kush/releases/download/v1.2.3/kush_1.2.3_linux_amd64.tar.gz
+      sha256: 58ac4f4ca89016ddfbb3e48230f90caf16a4feb9bfdc63a617ae6bcbc8eccf87
       selector:
         matchLabels:
           os: linux
           arch: amd64
     - bin: kush
-      uri: https://github.com/spechtlabs/kush/releases/download/v1.2.2/kush_1.2.2_darwin_arm64.tar.gz
-      sha256: 2fe812a2812b677aa5759af536c3d23021e18b5c0fb2dd4f7ab20eb5376d1c93
+      uri: https://github.com/spechtlabs/kush/releases/download/v1.2.3/kush_1.2.3_darwin_arm64.tar.gz
+      sha256: 443317be443f4133ef9f6ad410528ba378b9c43d9e90f9e635fc7ecaae6fbbed
       selector:
         matchLabels:
           os: darwin
           arch: arm64
     - bin: kush
-      uri: https://github.com/spechtlabs/kush/releases/download/v1.2.2/kush_1.2.2_darwin_amd64.tar.gz
-      sha256: 050d8db27a88decf720a3aacdb0e031e663270dbd899e9fc568715674eed0dc5
+      uri: https://github.com/spechtlabs/kush/releases/download/v1.2.3/kush_1.2.3_darwin_amd64.tar.gz
+      sha256: 81648eaaa215e99e95971180dc8a1869941153cf1d3ef5a2e57ef192fab524a3
       selector:
         matchLabels:
           os: darwin
