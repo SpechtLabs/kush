@@ -1,5 +1,6 @@
 ---
 title: OpenShift
+permalink: /guides/openshift/
 createTime: 2026/07/11 10:00:00
 ---
 

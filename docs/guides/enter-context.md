@@ -1,5 +1,6 @@
 ---
 title: Enter a context
+permalink: /guides/enter-context/
 createTime: 2026/07/10 10:00:00
 ---
 

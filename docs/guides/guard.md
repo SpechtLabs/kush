@@ -1,5 +1,6 @@
 ---
 title: Guard kubectl outside kush
+permalink: /guides/guard/
 createTime: 2026/07/10 10:00:00
 ---
 
