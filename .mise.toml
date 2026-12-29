@@ -153,6 +153,11 @@ description = "Build the documentation website (the docs workflow's second job)"
 dir = "docs"
 run = ["bun install --frozen-lockfile", "bun run build"]
 
+[tasks.docs-check]
+description = "Open every built documentation page in Chrome and fail on script errors (CHROME= sets the path)"
+dir = "docs"
+run = "bun check-pages.ts"
+
 # package.nix pins the hash of the vendored Go modules, so every go.sum change
 # (Renovate's included) needs a new one, or the Nix job in CI fails. Needs nix.
 # The nix-vendor-hash workflow runs this on every pull request that changes

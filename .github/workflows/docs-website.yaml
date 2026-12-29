@@ -84,6 +84,9 @@ jobs:
           # contributors (60 requests/hour without it, 1,000 with it).
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
+      - name: Open every page in Chrome
+        run: mise run docs-check
+
       - name: Upload Artifacts
         # Only the deploy job consumes this, and it runs on push/dispatch/schedule.
         if: github.event_name != 'pull_request'
