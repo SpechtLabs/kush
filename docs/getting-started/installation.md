@@ -1,5 +1,6 @@
 ---
 title: Installation
+permalink: /getting-started/installation/
 createTime: 2026/07/10 10:00:00
 ---
 

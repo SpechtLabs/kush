@@ -1,5 +1,6 @@
 ---
 title: Show your context in the prompt
+permalink: /guides/prompt/
 createTime: 2026/07/10 10:00:00
 ---
 

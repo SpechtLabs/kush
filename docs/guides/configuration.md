@@ -1,5 +1,6 @@
 ---
 title: Config & discovery
+permalink: /guides/configuration/
 createTime: 2026/07/10 10:00:00
 ---
 

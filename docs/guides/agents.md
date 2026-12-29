@@ -1,5 +1,6 @@
 ---
 title: Agent Plugins
+permalink: /guides/agents/
 createTime: 2026/07/10 10:00:00
 ---
 

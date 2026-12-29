@@ -1,5 +1,6 @@
 ---
 title: Run one command
+permalink: /guides/exec/
 createTime: 2026/07/10 10:00:00
 ---
 

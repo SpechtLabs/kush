@@ -1,5 +1,6 @@
 ---
 title: Switch namespaces
+permalink: /guides/namespaces/
 createTime: 2026/07/10 10:00:00
 ---
 
