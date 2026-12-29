@@ -54,5 +54,8 @@
     "build": "vuepress build . --clean-cache --clean-temp",
     "preview": "http-server ./.vuepress/dist",
     "vp-update": "npx vp-update"
+  },
+  "overrides": {
+    "vue-router": "^5.7.7"
   }
 }
